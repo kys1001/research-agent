@@ -1,0 +1,2150 @@
+{
+  "checked_at_utc": "2026-12-26T14:56:41+00:00",
+  "criteria": {
+    "doi": "doi.org GET의 HTTP·HTML 리디렉션을 따라가 최종 페이지에서 해당 논문의 DOI나 제목을 확인",
+    "title": "대소문자, 공백 및 구두점을 제외한 문자의 일치",
+    "year": "동일 제목의 출판연도 또는 온라인 선출판 연도와 일치",
+    "abstract": "공백과 줄바꿈, 유니코드 정규 형식, 소프트 하이픈만 정리하여 연속 문자열 대조",
+    "decision": "제목, 연도, 모든 근거 문구가 일치하면 통과. 불일치가 확인되면 제외하고 이유를 기록",
+    "access": "자동으로 해당 논문 페이지를 확인하면 자동 확인. 자동 접속 실패 또는 다른 페이지 도착 시 사람이 확인과 초록 확인 URL을 기록"
+  },
+  "summary": {
+    "대상": 12,
+    "통과": 12,
+    "제외": 0
+  },
+  "papers": [
+    {
+      "doi": "10.1186/s41239-023-00425-2",
+      "title": "AI-generated feedback on writing: insights into efficacy and ENL student preference",
+      "year": 2023,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (503)",
+      "abstract_urls": [
+        "https://api.crossref.org/works/10.1186/s41239-023-00425-2"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1186/s41239-023-00425-2",
+        "status": 503,
+        "final_url": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1186/s41239-023-00425-2",
+            "status": 302,
+            "location": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 503,
+        "article_url": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+            "title": "AI-generated feedback on writing: insights into efficacy and ENL student preference"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+            "field": "issued"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+          "kind": "Crossref",
+          "titles": [
+            "AI-generated feedback on writing: insights into efficacy and ENL student preference"
+          ],
+          "years": {
+            "published": [
+              2023
+            ],
+            "published-online": [
+              2023
+            ],
+            "issued": [
+              2023
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "학습 성과",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "피드백 선호",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+              "section": "Crossref abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1186/s41239-023-00425-2",
+          "redirects": []
+        },
+        {
+          "url": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2",
+          "status": 503,
+          "final_url": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.1186/s40561-024-00295-9",
+      "title": "Impact of ChatGPT on ESL students’ academic writing skills: a mixed methods intervention study",
+      "year": 2024,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (503)",
+      "abstract_urls": [
+        "https://api.crossref.org/works/10.1186/s40561-024-00295-9"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1186/s40561-024-00295-9",
+        "status": 503,
+        "final_url": "https://slejournal.springeropen.com/articles/10.1186/s40561-024-00295-9",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1186/s40561-024-00295-9",
+            "status": 302,
+            "location": "https://slejournal.springeropen.com/articles/10.1186/s40561-024-00295-9"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 503,
+        "article_url": "https://slejournal.springeropen.com/articles/10.1186/s40561-024-00295-9",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+            "title": "Impact of ChatGPT on ESL students’ academic writing skills: a mixed methods intervention study"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+            "field": "issued"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+          "kind": "Crossref",
+          "titles": [
+            "Impact of ChatGPT on ESL students’ academic writing skills: a mixed methods intervention study"
+          ],
+          "years": {
+            "published": [
+              2024
+            ],
+            "published-online": [
+              2024
+            ],
+            "issued": [
+              2024
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "학업 글쓰기 능력",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+              "section": "Crossref abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1186/s40561-024-00295-9",
+          "redirects": []
+        },
+        {
+          "url": "https://slejournal.springeropen.com/counter/pdf/10.1186/s40561-024-00295-9.pdf",
+          "status": 503,
+          "final_url": "https://slejournal.springeropen.com/counter/pdf/10.1186/s40561-024-00295-9.pdf",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/2331186x.2024.2410101",
+      "title": "The impact of ChatGPT feedback on the development of EFL students’ writing skills",
+      "year": 2024,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (403)",
+      "abstract_urls": [
+        "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1080/2331186x.2024.2410101",
+        "status": 403,
+        "final_url": "https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2410101",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1080/2331186x.2024.2410101",
+            "status": 302,
+            "location": "https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2410101"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 403,
+        "article_url": "https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2410101",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+            "title": "The impact of ChatGPT feedback on the development of EFL students’ writing skills"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+            "title": "The impact of ChatGPT feedback on the development of EFL students’ writing skills"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+            "field": "published-print"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+            "field": "issued"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+            "field": "publication_year"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+          "kind": "Crossref",
+          "titles": [
+            "The impact of ChatGPT feedback on the development of EFL students’ writing skills"
+          ],
+          "years": {
+            "published": [
+              2024
+            ],
+            "published-online": [
+              2024
+            ],
+            "published-print": [
+              2024
+            ],
+            "issued": [
+              2024
+            ]
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+          "kind": "OpenAlex",
+          "titles": [
+            "The impact of ChatGPT feedback on the development of EFL students’ writing skills"
+          ],
+          "years": {
+            "publication_year": [
+              2024
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+          "section": "OpenAlex abstract_inverted_index"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "글쓰기 수행",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1080/2331186x.2024.2410101",
+          "redirects": []
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2024.2410101",
+          "status": 403,
+          "final_url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2024.2410101",
+          "redirects": []
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+          "status": 200,
+          "final_url": "https://api.openalex.org/works/https://doi.org/10.1080/2331186x.2024.2410101",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/09588221.2025.2454541",
+      "title": "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self",
+      "year": 2025,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (403)",
+      "abstract_urls": [
+        "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1080/09588221.2025.2454541",
+        "status": 403,
+        "final_url": "https://www.tandfonline.com/doi/full/10.1080/09588221.2025.2454541",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1080/09588221.2025.2454541",
+            "status": 302,
+            "location": "https://www.tandfonline.com/doi/full/10.1080/09588221.2025.2454541"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 403,
+        "article_url": "https://www.tandfonline.com/doi/full/10.1080/09588221.2025.2454541",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+            "title": "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+            "title": "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+            "field": "issued"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+            "field": "publication_year"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+          "kind": "Crossref",
+          "titles": [
+            "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self"
+          ],
+          "years": {
+            "published": [
+              2025
+            ],
+            "published-online": [
+              2025
+            ],
+            "published-print": [
+              2026
+            ],
+            "issued": [
+              2025
+            ]
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+          "kind": "OpenAlex",
+          "titles": [
+            "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self"
+          ],
+          "years": {
+            "publication_year": [
+              2025
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+          "section": "OpenAlex abstract_inverted_index"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "사후 글쓰기 점수",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "이상적 제2언어 글쓰기 자아",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "도구 의존 및 글쓰기 주도성",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1080/09588221.2025.2454541",
+          "redirects": []
+        },
+        {
+          "url": "https://www.tandfonline.com/doi/pdf/10.1080/09588221.2025.2454541",
+          "status": 403,
+          "final_url": "https://www.tandfonline.com/doi/pdf/10.1080/09588221.2025.2454541",
+          "redirects": []
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+          "status": 200,
+          "final_url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2025.2454541",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/educsci15020232",
+      "title": "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences",
+      "year": 2025,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "자동 확인",
+      "access_reason": null,
+      "abstract_urls": [
+        "https://www.mdpi.com/2227-7102/15/2/232",
+        "https://api.crossref.org/works/10.3390/educsci15020232"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.3390/educsci15020232",
+        "status": 200,
+        "final_url": "https://www.mdpi.com/2227-7102/15/2/232",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.3390/educsci15020232",
+            "status": 302,
+            "location": "https://www.mdpi.com/2227-7102/15/2/232"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://www.mdpi.com/2227-7102/15/2/232",
+        "landing_opened": true
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "title": "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+            "title": "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "title": "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "prism.publicationdate"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "citation_publication_date"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "citation_online_date"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+            "field": "issued"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "prism.publicationdate"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "citation_publication_date"
+          },
+          {
+            "url": "https://www.mdpi.com/2227-7102/15/2/232",
+            "field": "citation_online_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "kind": "DOI 도착 페이지",
+          "titles": [
+            "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          ],
+          "years": {
+            "prism.publicationdate": [
+              2025
+            ],
+            "citation_publication_date": [
+              2025
+            ],
+            "citation_online_date": [
+              2025
+            ]
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+          "kind": "Crossref",
+          "titles": [
+            "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          ],
+          "years": {
+            "published": [
+              2025
+            ],
+            "published-online": [
+              2025
+            ],
+            "issued": [
+              2025
+            ]
+          }
+        },
+        {
+          "url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "kind": "공개 출처",
+          "titles": [
+            "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences"
+          ],
+          "years": {
+            "prism.publicationdate": [
+              2025
+            ],
+            "citation_publication_date": [
+              2025
+            ],
+            "citation_online_date": [
+              2025
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "section": "HTML Abstract"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "수정 빈도",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/0/abstract_quotes/1",
+          "measure": "수정 빈도",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "피드백 순서별 수정량",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/1",
+          "measure": "피드백 순서별 수정량",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "피드백 초점",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://www.mdpi.com/2227-7102/15/2/232",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+              "section": "Crossref abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.3390/educsci15020232",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.3390/educsci15020232",
+          "redirects": []
+        },
+        {
+          "url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "status": 200,
+          "final_url": "https://www.mdpi.com/2227-7102/15/2/232",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/09588221.2024.2447279",
+      "title": "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study",
+      "year": 2025,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (403)",
+      "abstract_urls": [
+        "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1080/09588221.2024.2447279",
+        "status": 403,
+        "final_url": "https://www.tandfonline.com/doi/full/10.1080/09588221.2024.2447279",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1080/09588221.2024.2447279",
+            "status": 302,
+            "location": "https://www.tandfonline.com/doi/full/10.1080/09588221.2024.2447279"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 403,
+        "article_url": "https://www.tandfonline.com/doi/full/10.1080/09588221.2024.2447279",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+            "title": "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+            "title": "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+            "field": "issued"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+            "field": "publication_year"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+          "kind": "Crossref",
+          "titles": [
+            "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study"
+          ],
+          "years": {
+            "published": [
+              2025
+            ],
+            "published-online": [
+              2025
+            ],
+            "published-print": [
+              2026
+            ],
+            "issued": [
+              2025
+            ]
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+          "kind": "OpenAlex",
+          "titles": [
+            "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study"
+          ],
+          "years": {
+            "publication_year": [
+              2025
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+          "section": "OpenAlex abstract_inverted_index"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "피드백 참여 및 수정 정확도",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "범주별 수정 반영",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "학습자 선호",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1080/09588221.2024.2447279",
+          "redirects": []
+        },
+        {
+          "url": "https://hub.hku.hk/handle/10722/359236",
+          "status": 403,
+          "final_url": "https://hub.hku.hk/handle/10722/359236",
+          "redirects": []
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+          "status": 200,
+          "final_url": "https://api.openalex.org/works/https://doi.org/10.1080/09588221.2024.2447279",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.caeai.2026.100590",
+      "title": "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study",
+      "year": 2026,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI가 리디렉션됐으나 논문 페이지를 열지 못함 (403)",
+      "abstract_urls": [
+        "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.1016/j.caeai.2026.100590",
+        "status": 200,
+        "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S2666920X26000524",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.1016/j.caeai.2026.100590",
+            "status": 302,
+            "location": "https://linkinghub.elsevier.com/retrieve/pii/S2666920X26000524"
+          }
+        ],
+        "resolved": true,
+        "meta_refreshes": [
+          {
+            "url": "https://linkinghub.elsevier.com/retrieve/articleSelectSinglePerm?Redirect=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS2666920X26000524%3Fvia%253Dihub",
+            "status": 403,
+            "final_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524?via%3Dihub",
+            "redirects": [
+              {
+                "url": "https://linkinghub.elsevier.com/retrieve/articleSelectSinglePerm?Redirect=https%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS2666920X26000524%3Fvia%253Dihub",
+                "status": 301,
+                "location": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524?via%3Dihub"
+              }
+            ]
+          }
+        ],
+        "article_request_status": 403,
+        "article_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524?via%3Dihub",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+            "title": "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+            "title": "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+            "field": "published-print"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+            "field": "issued"
+          },
+          {
+            "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+            "field": "publication_year"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+          "kind": "Crossref",
+          "titles": [
+            "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study"
+          ],
+          "years": {
+            "published": [
+              2026
+            ],
+            "published-print": [
+              2026
+            ],
+            "issued": [
+              2026
+            ]
+          }
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+          "kind": "OpenAlex",
+          "titles": [
+            "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study"
+          ],
+          "years": {
+            "publication_year": [
+              2026
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+          "section": "OpenAlex abstract_inverted_index"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "수정 에세이 점수",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "인지된 유용성 및 사용 용이성",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/1",
+          "measure": "인지된 유용성 및 사용 용이성",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "면담에서 보고된 경향",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+              "section": "OpenAlex abstract_inverted_index"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.1016/j.caeai.2026.100590",
+          "redirects": []
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524",
+          "status": 403,
+          "final_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524",
+          "redirects": []
+        },
+        {
+          "url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+          "status": 200,
+          "final_url": "https://api.openalex.org/works/https://doi.org/10.1016/j.caeai.2026.100590",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.5539/elt.v19n11p65",
+      "title": "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study",
+      "year": 2026,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "자동 확인",
+      "access_reason": null,
+      "abstract_urls": [
+        "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+        "https://api.crossref.org/works/10.5539/elt.v19n11p65"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.5539/elt.v19n11p65",
+        "status": 200,
+        "final_url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.5539/elt.v19n11p65",
+            "status": 302,
+            "location": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+        "landing_opened": true
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "title": "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+            "title": "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          },
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "title": "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "field": "dc.date.issued"
+          },
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "field": "citation_publication_date"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+            "field": "issued"
+          },
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "field": "dc.date.issued"
+          },
+          {
+            "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+            "field": "citation_publication_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+          "kind": "DOI 도착 페이지",
+          "titles": [
+            "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          ],
+          "years": {
+            "dc.date.issued": [
+              2026
+            ],
+            "citation_publication_date": [
+              2026
+            ]
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+          "kind": "Crossref",
+          "titles": [
+            "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          ],
+          "years": {
+            "published": [
+              2026
+            ],
+            "published-online": [
+              2026
+            ],
+            "issued": [
+              2026
+            ]
+          }
+        },
+        {
+          "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+          "kind": "공개 출처",
+          "titles": [
+            "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study"
+          ],
+          "years": {
+            "dc.date.issued": [
+              2026
+            ],
+            "citation_publication_date": [
+              2026
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+          "section": "HTML Abstract"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "수정 글 종합 품질",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "수정 글 논증 품질",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "수정 글 언어 품질",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/3/abstract_quotes/0",
+          "measure": "수정 깊이 및 피드백 반영",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/4/abstract_quotes/0",
+          "measure": "언어 관련 대비",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/5/abstract_quotes/0",
+          "measure": "AI 미사용 전이 과제의 논증",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/6/abstract_quotes/0",
+          "measure": "AI 미사용 전이 과제의 종합 결과",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+              "section": "HTML Abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.5539/elt.v19n11p65",
+          "redirects": []
+        },
+        {
+          "url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+          "status": 200,
+          "final_url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.37736/kjlr.2026.10.17.5.11",
+      "title": "Self-Monitoring And Selective Revision With Generative AI Prompts In College Writing －Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types",
+      "year": 2026,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "자동 확인",
+      "access_reason": null,
+      "abstract_urls": [
+        "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+        "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.37736/kjlr.2026.10.17.5.11",
+        "status": 200,
+        "final_url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.37736/kjlr.2026.10.17.5.11",
+            "status": 302,
+            "location": "https://scholar.kyobobook.co.kr/article/detail/4010073457926"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+        "landing_opened": true
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+            "title": "Self-Monitoring And Selective Revision With Generative AI  Prompts In College Writing －Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types"
+          },
+          {
+            "url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+            "title": "Self-Monitoring And Selective Revision With Generative AI Prompts In College Writing － Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+            "field": "published-online"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+            "field": "published-print"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+            "field": "issued"
+          },
+          {
+            "url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+            "field": "citation_publication_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+          "kind": "DOI 도착 페이지",
+          "titles": [
+            "대학 글쓰기에서 생성형 AI 프롬프트를 활용한 자기점검과 선택적 수정 －문단 유형별 AI 제안의 평가와 수정 양상"
+          ],
+          "years": {
+            "citation_publication_date": [
+              2026
+            ]
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+          "kind": "Crossref",
+          "titles": [
+            "Self-Monitoring And Selective Revision With Generative AI  Prompts In College Writing －Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types"
+          ],
+          "years": {
+            "published": [
+              2026
+            ],
+            "published-online": [
+              2026
+            ],
+            "published-print": [
+              2026
+            ],
+            "issued": [
+              2026
+            ]
+          }
+        },
+        {
+          "url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+          "kind": "공개 출처",
+          "titles": [
+            "Self-Monitoring And Selective Revision With Generative AI Prompts In College Writing － Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types"
+          ],
+          "years": {
+            "citation_publication_date": [
+              2026
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+          "section": "HTML Abstract"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "자기보고 수용률",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "문단 유형별 수정 양상",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/1",
+          "measure": "문단 유형별 수정 양상",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/1",
+          "measure": "학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010073457926",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+              "section": "Crossref abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.37736/kjlr.2026.10.17.5.11",
+          "redirects": []
+        },
+        {
+          "url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+          "status": 200,
+          "final_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.30935/cedtech/15607",
+      "title": "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes",
+      "year": 2024,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "자동 확인",
+      "access_reason": null,
+      "abstract_urls": [
+        "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+        "https://api.crossref.org/works/10.30935/cedtech/15607",
+        "https://eric.ed.gov/?id=EJ1449367"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.30935/cedtech/15607",
+        "status": 200,
+        "final_url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.30935/cedtech/15607",
+            "status": 302,
+            "location": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+        "landing_opened": true
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+            "title": "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+            "title": "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes"
+          },
+          {
+            "url": "https://eric.ed.gov/?id=EJ1449367",
+            "title": "Enhancing University Level English Proficiency with Generative AI: Empirical Insights into Automated Feedback and Learning Outcomes."
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+            "field": "citation_publication_date"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+            "field": "published"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+            "field": "published-print"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+            "field": "issued"
+          },
+          {
+            "url": "https://eric.ed.gov/?id=EJ1449367",
+            "field": "citation_publication_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+          "kind": "DOI 도착 페이지",
+          "titles": [
+            "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes"
+          ],
+          "years": {
+            "citation_publication_date": [
+              2024
+            ]
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+          "kind": "Crossref",
+          "titles": [
+            "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes"
+          ],
+          "years": {
+            "published": [
+              2024
+            ],
+            "published-print": [
+              2024
+            ],
+            "issued": [
+              2024
+            ]
+          }
+        },
+        {
+          "url": "https://eric.ed.gov/?id=EJ1449367",
+          "kind": "공개 출처",
+          "titles": [
+            "Enhancing University Level English Proficiency with Generative AI: Empirical Insights into Automated Feedback and Learning Outcomes."
+          ],
+          "years": {
+            "citation_publication_date": [
+              2024
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+          "section": "Crossref abstract"
+        },
+        {
+          "url": "https://eric.ed.gov/?id=EJ1449367",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://eric.ed.gov/?id=EJ1449367",
+          "section": "HTML Abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "수정 에세이의 질",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "참여와 동기",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+              "section": "Crossref abstract"
+            },
+            {
+              "url": "https://eric.ed.gov/?id=EJ1449367",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "수정 과정의 감정",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://www.cedtech.net/article/enhancing-university-level-english-proficiency-with-generative-ai-empirical-insights-into-automated-15607",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+              "section": "Crossref abstract"
+            },
+            {
+              "url": "https://eric.ed.gov/?id=EJ1449367",
+              "section": "HTML Abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.30935/cedtech/15607",
+          "redirects": []
+        },
+        {
+          "url": "https://eric.ed.gov/?id=EJ1449367",
+          "status": 200,
+          "final_url": "https://eric.ed.gov/?id=EJ1449367",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.23115/jlaeri.2026.11.02.187.",
+      "title": "대학생 글쓰기의 문법⋅표현⋅논리오류 변화 연구 -GPT-4 피드백 수용 양상을 중심으로-",
+      "year": 2026,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "사람이 확인",
+      "access_reason": "DOI 도착 페이지가 해당 논문으로 확인되지 않음",
+      "abstract_urls": [
+        "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.23115/jlaeri.2026.11.02.187.",
+        "status": 200,
+        "final_url": "https://www.pcu.ac.kr/jlaeri",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.23115/jlaeri.2026.11.02.187.",
+            "status": 302,
+            "location": "https://www.pcu.ac.kr/jlaeri"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://www.pcu.ac.kr/jlaeri",
+        "landing_opened": false
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+            "title": "대학생 글쓰기의 문법⋅표현⋅논리오류 변화 연구 -GPT-4 피드백 수용 양상을 중심으로-"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+            "field": "citation_publication_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+          "kind": "공개 출처",
+          "titles": [
+            "대학생 글쓰기의 문법⋅표현⋅논리오류 변화 연구 -GPT-4 피드백 수용 양상을 중심으로-"
+          ],
+          "years": {
+            "citation_publication_date": [
+              2026
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+          "section": "HTML Abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "피드백 수용 방식별 비율",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/0/abstract_quotes/1",
+          "measure": "피드백 수용 방식별 비율",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "문법 오류 변화",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "HTML Abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/2/abstract_quotes/0",
+          "measure": "표현·논리 오류 변화",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "citation_abstract"
+            },
+            {
+              "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+              "section": "HTML Abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.23115/jlaeri.2026.11.02.187.",
+          "status": 404,
+          "final_url": "https://api.crossref.org/works/10.23115/jlaeri.2026.11.02.187.",
+          "redirects": []
+        },
+        {
+          "url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+          "status": 200,
+          "final_url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+          "redirects": []
+        }
+      ]
+    },
+    {
+      "doi": "10.37736/kjlr.2025.08.16.4.07",
+      "title": "논증적 글쓰기 교육에서 AI 챗봇 피드백 활용과 학습자 수용 양상 연구 - GPTs 기반 맞춤형 피드백 챗봇 개발 및 교육 효과 분석을 중심으로",
+      "year": 2025,
+      "status": "통과",
+      "reasons": [],
+      "unverified": [],
+      "access": "자동 확인",
+      "access_reason": null,
+      "abstract_urls": [
+        "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+        "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07"
+      ],
+      "doi_check": {
+        "url": "https://doi.org/10.37736/kjlr.2025.08.16.4.07",
+        "status": 200,
+        "final_url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+        "redirects": [
+          {
+            "url": "https://doi.org/10.37736/kjlr.2025.08.16.4.07",
+            "status": 302,
+            "location": "https://scholar.kyobobook.co.kr/article/detail/4010071576649"
+          }
+        ],
+        "resolved": true,
+        "article_request_status": 200,
+        "article_url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+        "landing_opened": true
+      },
+      "title_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+            "title": "논증적 글쓰기 교육에서 AI 챗봇 피드백 활용과 학습자 수용 양상 연구 - GPTs 기반 맞춤형 피드백 챗봇 개발 및 교육 효과 분석을 중심으로"
+          }
+        ]
+      },
+      "year_check": {
+        "matched": true,
+        "matches": [
+          {
+            "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+            "field": "citation_publication_date"
+          }
+        ]
+      },
+      "bibliography": [
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+          "kind": "DOI 도착 페이지",
+          "titles": [
+            "논증적 글쓰기 교육에서 AI 챗봇 피드백 활용과 학습자 수용 양상 연구 - GPTs 기반 맞춤형 피드백 챗봇 개발 및 교육 효과 분석을 중심으로"
+          ],
+          "years": {
+            "citation_publication_date": [
+              2025
+            ]
+          }
+        },
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+          "kind": "Crossref",
+          "titles": [
+            "A Study on the use of AI Chatbot feedback in argumentative writing education and learner acceptance patterns － Focusing on the development of GPTs-based customized feedback Chatbots and analysis of educational effects"
+          ],
+          "years": {
+            "published": [
+              2025
+            ],
+            "published-online": [
+              2025
+            ],
+            "published-print": [
+              2025
+            ],
+            "issued": [
+              2025
+            ]
+          }
+        }
+      ],
+      "abstract_sources": [
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+          "section": "citation_abstract"
+        },
+        {
+          "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+          "section": "HTML Abstract"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+          "section": "Crossref abstract"
+        }
+      ],
+      "abstract_checks": [
+        {
+          "pointer": "/results/0/abstract_quotes/0",
+          "measure": "전문가 평가 보고서의 질",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/0",
+          "measure": "피드백에 대한 학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+              "section": "Crossref abstract"
+            }
+          ]
+        },
+        {
+          "pointer": "/results/1/abstract_quotes/1",
+          "measure": "피드백에 대한 학습자 인식",
+          "status": "일치",
+          "matches": [
+            {
+              "url": "https://scholar.kyobobook.co.kr/article/detail/4010071576649",
+              "section": "HTML Abstract"
+            },
+            {
+              "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+              "section": "Crossref abstract"
+            }
+          ]
+        }
+      ],
+      "source_attempts": [
+        {
+          "url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.37736/kjlr.2025.08.16.4.07",
+          "redirects": []
+        },
+        {
+          "url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?artiId=ART003242127",
+          "status": 200,
+          "final_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?artiId=ART003242127",
+          "redirects": []
+        }
+      ]
+    }
+  ]
+}

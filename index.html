@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 글쓰기 피드백 연구</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #ffffff;
+      --ink: #222222;
+      --muted: #6a6a6a;
+      --hairline: #dddddd;
+      --soft: #f7f7f7;
+      --primary: #ff385c;
+      --active: #e00b41;
+      --disabled: #ffd1da;
+      --search-shadow: 0 0 0 1px rgb(0 0 0 / 2%),
+        0 2px 6px rgb(0 0 0 / 4%), 0 4px 8px rgb(0 0 0 / 10%);
+      font: 400 16px/1.5 Inter, system-ui, "Malgun Gothic", sans-serif;
+      color: var(--ink);
+      background: var(--canvas);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body, h1, h2, h3, p { margin: 0; }
+    button, input, select { font: inherit; color: inherit; }
+    button, summary, select { cursor: pointer; }
+    a { color: #982043; overflow-wrap: anywhere; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+    .container {
+      width: min(calc(100% - 64px), 1280px);
+      margin-inline: auto;
+    }
+
+    .masthead { border-bottom: 1px solid var(--hairline); }
+    .masthead .container {
+      display: flex;
+      align-items: center;
+      min-height: 80px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .intro {
+      padding-block: 48px 32px;
+      text-align: center;
+    }
+
+    .section-label {
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.29;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.43;
+      text-wrap: balance;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    h2 { font-size: 21px; line-height: 1.43; }
+
+    .overview {
+      max-width: 960px;
+      margin: 0 auto 32px;
+      padding: 24px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--soft);
+    }
+    .overview-list { display: grid; gap: 12px; margin-top: 12px; }
+    .overview-item { display: grid; gap: 4px; word-break: keep-all; overflow-wrap: anywhere; }
+    .overview-item + .overview-item { padding-top: 12px; border-top: 1px solid var(--hairline); }
+    .citation-button {
+      justify-self: start;
+      min-height: 36px;
+      padding: 4px 10px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--canvas);
+      color: #982043;
+      text-align: left;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .search-section { padding-block: 40px; text-align: center; }
+    .search {
+      max-width: 560px;
+      margin: 16px auto 0;
+    }
+
+    .search-pill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      height: 64px;
+      padding: 0 8px 0 24px;
+      border: 1px solid var(--hairline);
+      border-radius: 9999px;
+      background: var(--canvas);
+      box-shadow: var(--search-shadow);
+    }
+
+    .search-pill:focus-within { border-color: var(--ink); }
+    .search-pill input {
+      min-width: 0;
+      flex: 1;
+      border: 0;
+      background: transparent;
+    }
+
+    input::placeholder { color: var(--muted); opacity: 1; }
+
+    .search-orb {
+      display: grid;
+      place-items: center;
+      flex: 0 0 48px;
+      width: 48px;
+      height: 48px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      color: var(--canvas);
+      background: var(--primary);
+    }
+
+    .search-orb:disabled {
+      color: var(--muted);
+      background: var(--disabled);
+      cursor: not-allowed;
+    }
+
+    .magnifier {
+      position: relative;
+      width: 14px;
+      height: 14px;
+      margin: 0 3px 3px 0;
+      border: 2px solid currentColor;
+      border-radius: 50%;
+    }
+
+    .magnifier::after {
+      position: absolute;
+      top: 9px;
+      left: 9px;
+      width: 7px;
+      height: 2px;
+      border-radius: 4px;
+      background: currentColor;
+      transform: rotate(45deg);
+      transform-origin: left center;
+      content: "";
+    }
+
+    .search-entry { display: none; }
+    .search-status, .empty {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.43;
+    }
+
+    .search-status { margin-top: 12px; }
+    .search-status[data-error] { color: #a32915; }
+    .search-results { margin-top: 16px; text-align: left; }
+    .search-list { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+    .search-list li { padding: 12px; border: 1px solid var(--hairline); border-radius: 14px; }
+    .search-list a, .table-frame a { display: inline-block; margin-top: 4px; }
+    .meta { color: var(--muted); font-size: 14px; }
+
+    .research {
+      padding-block: 32px;
+      border-top: 1px solid var(--hairline);
+      background: var(--soft);
+    }
+
+    .research-sections {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .panel {
+      min-width: 0;
+      padding: 24px;
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      background: var(--canvas);
+    }
+
+    .panel h2 { margin-bottom: 16px; }
+    .panel { overflow-wrap: anywhere; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 8px; }
+    .filters label { display: grid; flex: 1 1 120px; gap: 4px; min-width: 0; font-size: 14px; }
+    .filters input, .filters select { width: 100%; min-height: 44px; padding: 6px 8px; border: 1px solid #aaa; border-radius: 8px; background: var(--canvas); }
+    .legend { display: grid; gap: 4px; }
+    .evidence-status { margin-bottom: 8px; }
+    .citation-filter { margin: 8px 0 16px; padding: 10px; background: var(--soft); border-radius: 8px; }
+    .citation-filter button { margin-top: 4px; }
+
+    .table-frame {
+      overflow: hidden;
+      border: 1px solid var(--hairline);
+      border-radius: 8px;
+    }
+
+    table { width: 100%; table-layout: fixed; border-collapse: collapse; }
+    th:first-child { width: 29%; }
+    th:nth-child(2) { width: 16%; }
+    th:last-child { width: 21%; }
+    th {
+      padding: 12px;
+      border-bottom: 1px solid var(--hairline);
+      background: var(--soft);
+      text-align: left;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.29;
+    }
+
+    td { padding: 12px; vertical-align: top; font-size: 14px; border-bottom: 1px solid var(--hairline); }
+    tr:last-child td { border-bottom: 0; }
+    td ul { padding-left: 16px; margin: 4px 0 8px; }
+    td details p { margin: 6px 0; }
+    .paper-title { display: block; }
+    .paper-number, .confidence { color: #982043; font-weight: 600; }
+    .row-label { display: none; }
+    .claims { display: grid; gap: 16px; }
+    .claims h3 { font-size: 16px; }
+    .claim { margin-top: 8px; border: 1px solid var(--hairline); border-radius: 14px; }
+    .claim summary { padding: 12px; }
+    .claim-body { display: block; margin-top: 8px; }
+    .claim summary .meta { display: block; margin-top: 8px; }
+    .claim[open] summary { border-bottom: 1px solid var(--hairline); }
+    .claim-evidence { padding: 12px; }
+    .claim-evidence ul { margin: 0 0 12px; padding-left: 20px; }
+    .minor-button { min-height: 44px; padding: 6px 12px; border: 1px solid #aaa; border-radius: 8px; background: var(--canvas); }
+    .scope p { margin-top: 8px; }
+
+    .site-footer {
+      padding-block: 24px;
+      border-top: 1px solid var(--hairline);
+      color: var(--muted);
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+    .site-footer p + p { margin-top: 6px; }
+
+    dialog {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      max-width: none;
+      height: 100%;
+      max-height: none;
+      margin: 0;
+      padding: 24px 16px;
+      border: 0;
+      color: var(--ink);
+      background: var(--canvas);
+    }
+
+    dialog::backdrop { background: rgb(0 0 0 / 50%); }
+    .dialog-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .close {
+      min-width: 48px;
+      min-height: 48px;
+      padding: 8px 12px;
+      border: 1px solid var(--ink);
+      border-radius: 8px;
+      background: var(--canvas);
+      cursor: pointer;
+    }
+
+    @media (width < 744px) {
+      .container { width: calc(100% - 32px); }
+      .masthead .container { min-height: 64px; }
+      .intro { padding-block: 32px 24px; }
+      .overview { margin-bottom: 24px; padding: 16px; }
+      .search-desktop { display: none; }
+      .search-entry { display: flex; justify-content: space-between; cursor: pointer; }
+      .search-entry:active .search-orb { background: var(--active); }
+      .panel { padding: 16px; }
+      table, tbody, tr, td { display: block; }
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      tr + tr { border-top: 1px solid var(--hairline); }
+      td { padding: 6px 12px; border: 0; }
+      td:first-child { padding-top: 12px; }
+      td:last-child { padding-bottom: 12px; }
+      .row-label { display: inline; font-weight: 600; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">AI 글쓰기 피드백 연구</div>
+  </header>
+
+  <main>
+    <section class="container intro" aria-labelledby="research-question">
+      <p class="section-label">연구 질문</p>
+      <h1 id="research-question">생성형 AI 피드백은 대학생의 글쓰기에 어떤 영향을 주는가?</h1>
+    </section>
+
+    <section class="container overview" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">한눈에 보는 결론</h2>
+      <div class="overview-list" id="overview"></div>
+    </section>
+
+    <div class="research">
+      <div class="container research-sections">
+        <section class="panel" aria-labelledby="evidence-heading">
+          <h2 id="evidence-heading" tabindex="-1">논문 근거표</h2>
+          <div class="legend meta">
+            <p><strong>초록만 확인</strong> · 공개된 논문 요약에서 확인한 내용입니다. 논문 본문은 검토하지 않았습니다.</p>
+            <p><strong>직접 확인 필요</strong> · DOI가 연결하는 논문 페이지를 자동으로 확인하지 못해 직접 열어볼 필요가 있습니다. 초록을 대조한 별도 주소를 함께 제공합니다.</p>
+          </div>
+          <div class="filters">
+            <label>선정 상태<select id="decision-filter"><option>포함</option><option value="">전체</option><option>제외</option><option>확인 필요</option></select></label>
+            <label>글쓰기 맥락<select id="context-filter"><option value="">전체</option></select></label>
+            <label>제목 또는 식별자<input type="search" id="paper-filter" autocomplete="off" placeholder="제목·DOI·ERIC 번호"></label>
+          </div>
+          <div class="citation-filter" id="citation-filter" hidden>
+            <p id="citation-label"></p>
+            <button type="button" class="minor-button" id="clear-citation">이전 필터로 돌아가기</button>
+          </div>
+          <p class="meta evidence-status" id="evidence-status" role="status"></p>
+          <div class="table-frame">
+            <table aria-labelledby="evidence-heading" role="table">
+              <thead>
+                <tr>
+                  <th scope="col">논문</th>
+                  <th scope="col">글쓰기 맥락</th>
+                  <th scope="col">주요 결과</th>
+                  <th scope="col">공개 링크</th>
+                </tr>
+              </thead>
+              <tbody id="evidence-rows" role="rowgroup">
+                <tr><td class="empty" colspan="4">자료를 준비하고 있습니다</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="conclusion-heading">
+          <h2 id="conclusion-heading">자세한 결론</h2>
+          <div class="claims" id="claims"><p class="empty">자료를 준비하고 있습니다</p></div>
+        </section>
+      </div>
+    </div>
+
+    <section class="container search-section" aria-labelledby="paper-search-heading">
+      <h2 id="paper-search-heading">논문 검색</h2>
+      <div class="search" role="search" aria-labelledby="paper-search-heading">
+        <form class="search-pill search-desktop" data-eric-form>
+          <input type="search" aria-label="논문 검색어" aria-describedby="search-status"
+            placeholder="논문 검색어를 입력하세요" autocomplete="off" spellcheck="false">
+          <button class="search-orb" type="submit" aria-label="ERIC 검색" disabled>
+            <span class="magnifier" aria-hidden="true"></span>
+          </button>
+        </form>
+        <button class="search-pill search-entry" type="button" aria-haspopup="dialog"
+          aria-controls="search-dialog" aria-describedby="search-status">
+          ERIC 논문 검색
+          <span class="search-orb" aria-hidden="true"><span class="magnifier"></span></span>
+        </button>
+        <p class="search-status" id="search-status">검색어는 미국 교육학술 데이터베이스 ERIC으로 전송되며, 이 페이지는 검색어를 저장하지 않습니다.</p>
+        <div class="search-results" data-eric-results></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>근거표 논문 검색일 <time datetime="2026-12-26">2026년 12월 26일</time> <span id="research-counts"></span></p>
+      <p>AI가 연구 근거와 결론을 정리했습니다. ‘직접 확인 필요’ 표시가 붙은 DOI 링크와 주요 해석은 사람이 직접 확인해야 합니다.</p>
+      <p>DESIGN.md 참고 자료 · <a href="https://getdesign.md/airbnb/design-md">getdesign.md의 에어비앤비 분석본</a></p>
+    </div>
+  </footer>
+
+  <dialog id="search-dialog" aria-labelledby="search-heading">
+    <div class="dialog-header">
+      <h2 id="search-heading">ERIC 논문 검색</h2>
+      <form method="dialog"><button class="close">닫기</button></form>
+    </div>
+    <form class="search-pill" data-eric-form>
+      <input type="search" aria-label="논문 검색어" aria-describedby="mobile-search-status"
+        placeholder="논문 검색어를 입력하세요" autocomplete="off" spellcheck="false" autofocus>
+      <button class="search-orb" type="submit" aria-label="ERIC 검색" disabled>
+        <span class="magnifier" aria-hidden="true"></span>
+      </button>
+    </form>
+    <p class="search-status" id="mobile-search-status">검색어는 미국 교육학술 데이터베이스 ERIC으로 전송되며, 이 페이지는 검색어를 저장하지 않습니다.</p>
+    <div class="search-results" data-eric-results></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

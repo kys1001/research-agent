@@ -1,0 +1,449 @@
+[
+  {
+    "title": "AI-generated feedback on writing: insights into efficacy and ENL student preference",
+    "authors": [
+      "Juan Escalante",
+      "Austin Pack",
+      "Alex James Barrett"
+    ],
+    "year": 2023,
+    "journal": "International Journal of Educational Technology in Higher Education",
+    "doi": "10.1186/s41239-023-00425-2",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 1252,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4387954002",
+    "public_url": "https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-023-00425-2",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학생 ENL 학습자의 GPT-4와 튜터 피드백을 비교한 6주 쓰기 성과 연구다."
+  },
+  {
+    "title": "Impact of ChatGPT on ESL students’ academic writing skills: a mixed methods intervention study",
+    "authors": [
+      "Santosh Kumar Mahapatra"
+    ],
+    "year": 2024,
+    "journal": "Smart Learning Environments",
+    "doi": "10.1186/s40561-024-00295-9",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 1209,
+    "search_query": "title_and_abstract.search:\"impact of ChatGPT on ESL students\" OR \"ChatGPT-generated feedback on technical writing skills\",publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4391780419",
+    "public_url": "https://slejournal.springeropen.com/counter/pdf/10.1186/s40561-024-00295-9.pdf#page=1",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학 ESL 수업에서 ChatGPT 형성 피드백을 적용하고 학업 글쓰기 시험 결과를 측정했다."
+  },
+  {
+    "title": "The impact of ChatGPT feedback on the development of EFL students’ writing skills",
+    "authors": [
+      "Petra Poláková",
+      "Petra Ivenz"
+    ],
+    "year": 2024,
+    "journal": "Cogent Education",
+    "doi": "10.1080/2331186x.2024.2410101",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 382,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4403024668",
+    "public_url": "https://www.tandfonline.com/doi/pdf/10.1080/2331186X.2024.2410101#page=1",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "EFL 대학생 110명의 ChatGPT 피드백 개입 전후 글쓰기 수행을 비교했다."
+  },
+  {
+    "title": "L2 students’ barriers in engaging with form and content-focused AI-generated feedback in revising their compositions",
+    "authors": [
+      "Ziqi Chen",
+      "Xinhua Zhu",
+      "Qi Lu",
+      "Wei Wei"
+    ],
+    "year": 2024,
+    "journal": "Computer Assisted Language Learning",
+    "doi": "10.1080/09588221.2024.2422478",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 138,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4404107489",
+    "public_url": "https://ira.lib.polyu.edu.hk/handle/10397/114336",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "EFL 전공 학생의 초안 피드백 수용 행동을 다뤘으며, 상위 12편에서는 비교 조건이 있는 수정 연구를 우선했다."
+  },
+  {
+    "title": "Comparing the effects of ChatGPT and automated writing evaluation on students’ writing and ideal L2 writing self",
+    "authors": [
+      "Huawei Shi",
+      "Ching Sing Chai",
+      "Sihan Zhou",
+      "Scott Aubrey"
+    ],
+    "year": 2025,
+    "journal": "Computer Assisted Language Learning",
+    "doi": "10.1080/09588221.2025.2454541",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 211,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (\"writing performance\" OR \"essay quality\" OR \"writing accuracy\") AND (\"college students\" OR undergraduate OR \"university students\") AND feedback,publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4407108474",
+    "public_url": "https://www.tandfonline.com/doi/pdf/10.1080/09588221.2025.2454541#page=6",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학생 글쓰기 수업에서 ChatGPT, 기존 자동 평가 및 통제 조건을 무작위 배정하여 글쓰기 성과를 비교했다.",
+    "publication_note": "2025년 온라인 선출판, 2026년 권호 수록"
+  },
+  {
+    "title": "Enhancing EFL Writing Revision Practices: The Impact of AI- and Teacher-Generated Feedback and Their Sequences",
+    "authors": [
+      "Thi Thanh Thao Tran"
+    ],
+    "year": 2025,
+    "journal": "Education Sciences",
+    "doi": "10.3390/educsci15020232",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 196,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4407527232",
+    "public_url": "https://www.mdpi.com/2227-7102/15/2/232",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학생 초안에 Gemini와 교사 피드백을 적용하고 에세이 수정 행동과 피드백 순서를 비교했다."
+  },
+  {
+    "title": "Investigating students’ uptake of teacher- and ChatGPT-generated feedback in EFL writing: a comparison study",
+    "authors": [
+      "Shaoyan Zou",
+      "Kai Guo",
+      "Jun Wang",
+      "Yu Liu"
+    ],
+    "year": 2025,
+    "journal": "Computer Assisted Language Learning",
+    "doi": "10.1080/09588221.2024.2447279",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 178,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4406036786",
+    "public_url": "https://hub.hku.hk/handle/10722/359236",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학생의 논증 초안에 교사와 ChatGPT 피드백을 적용하고 실제 수정의 정확성과 수용을 비교했다."
+  },
+  {
+    "title": "Exploring second language writers’ engagement with ChatGPT feedback: Revision behaviors and perceptions",
+    "authors": [
+      "Behice Ceyda Cengiz",
+      "Zeynep Bilki",
+      "Amine Hatun Ataş",
+      "Berkan Çelik"
+    ],
+    "year": 2025,
+    "journal": "System",
+    "doi": "10.1016/j.system.2025.103837",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 57,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4414153929",
+    "public_url": "https://avesis.tedu.edu.tr/yayin/d4f08348-aebc-4f07-9055-c529227fbbea/exploring-second-language-writers-engagement-with-chatgpt-feedback-revision-behaviors-and-perceptions",
+    "review_status": "찾지 못함",
+    "selection_status": "제외",
+    "selection_reason": "대학 연구기관의 서지 레코드에서 DOI를 확인했으나 공개 초록이나 원문을 열어 선정 기준을 대조하지 못했다."
+  },
+  {
+    "title": "A Comparative Study of ChatGPT and Human Writing Feedback: Characteristics, Effectiveness, and Learner Preferences",
+    "authors": [
+      "Youmi Jang",
+      "Minkyung Cho"
+    ],
+    "year": 2025,
+    "journal": "Studies in English Education",
+    "doi": "10.22275/see.30.4.11",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 2,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\" OR \"GPT-4\" OR \"large language model\") AND (\"writing feedback\" OR \"written feedback\" OR \"corrective feedback\") AND (\"university students\" OR \"undergraduate students\" OR \"college students\" OR \"higher education\"),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7123362600",
+    "public_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003286477",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학 1학년의 초고 및 수정 성과가 관련 기준에 부합하며, 상위 12편 선정에서 언어 맥락이 명시된 비교 연구를 우선했다."
+  },
+  {
+    "title": "Assessing ChatGPT Feedback for EFL Learners’ Engagement and Writing Performance",
+    "authors": [
+      "Mark Feng Teng",
+      "Jerry Huang"
+    ],
+    "year": 2026,
+    "journal": "International Journal of Applied Linguistics",
+    "doi": "10.1111/ijal.70155",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 43,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7134183498",
+    "public_url": "https://doi.org/10.1111/ijal.70155",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생 174명의 쓰기 성과와 참여를 다루지만, 상위 12편 선정에서 공개 원문을 확보했거나 실제 초안 수정 결과를 직접 보고한 연구를 우선했다."
+  },
+  {
+    "title": "Teacher feedback and ChatGPT feedback on Chinese university EFL learners’ English essay revision: A mixed-methods study",
+    "authors": [
+      "Feifei Han",
+      "Zehua Wang"
+    ],
+    "year": 2026,
+    "journal": "Computers and Education: Artificial Intelligence",
+    "doi": "10.1016/j.caeai.2026.100590",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 14,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7148891598",
+    "public_url": "https://www.sciencedirect.com/science/article/pii/S2666920X26000524",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "EFL 대학생이 두 초안을 교사 또는 ChatGPT 피드백에 따라 각각 수정했고 수정본 점수를 비교했다."
+  },
+  {
+    "title": "Enhancing L2 writing with AI: Effects of ChatGPT feedback and the role of student engagement",
+    "authors": [
+      "Linqian Ding",
+      "Di Zou",
+      "Lucas Kohnke"
+    ],
+    "year": 2026,
+    "journal": "Artificial Intelligence in Language Education",
+    "doi": "10.29140/aile.2026.103356",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 10,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\" OR \"GPT-4\" OR \"large language model\") AND (\"writing feedback\" OR \"written feedback\" OR \"corrective feedback\") AND (\"university students\" OR \"undergraduate students\" OR \"college students\" OR \"higher education\"),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7167609416",
+    "public_url": "https://www.castledown.com/journals/aile/article/view/aile.2026.103356",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생의 쓰기 수행과 피드백 참여를 측정했으며, 상위 12편 선정에서는 초안과 수정본을 직접 비교하거나 무작위 배정한 연구를 우선했다."
+  },
+  {
+    "title": "Measuring the Impact of ChatGPT Feedback on Saudi Undergraduate EFL Learners' Writing Skills",
+    "authors": [
+      "Faris Salim Allehyani",
+      "Nasser Raqe Alqahtani",
+      "Mohammad Jamshed",
+      "Wahaj Unnisa Warda"
+    ],
+    "year": 2026,
+    "journal": "Theory and Practice in Language Studies",
+    "doi": "10.17507/tpls.1602.32",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 8,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7127050284",
+    "public_url": "https://tpls.academypublication.com/index.php/tpls/article/view/11695",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생 대상 비교 개입이며, 주 결과가 굴절 형태소 오류에 집중되어 상위 12편 선정에서 폭넓은 글의 질 또는 실제 수정 행동을 다룬 연구를 우선했다."
+  },
+  {
+    "title": "Two voices, one draft: a diachronic comparison of human and AI feedback in EFL essay writing",
+    "authors": [
+      "Szu-Yu Ruby Chen"
+    ],
+    "year": 2026,
+    "journal": "Australian Journal of Applied Linguistics",
+    "doi": "10.29140/ajal.2026.103200",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 5,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\" OR \"GPT-4\" OR \"large language model\") AND (\"writing feedback\" OR \"written feedback\" OR \"corrective feedback\") AND (\"university students\" OR \"undergraduate students\" OR \"college students\" OR \"higher education\"),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7140038316",
+    "public_url": "https://www.castledown.com/journals/ajal/article/view/ajal.2026.103200",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생에게 교사 피드백 후 ChatGPT 피드백을 고정 순서로 적용했다. 상위 12편 선정에서는 순서나 비교 조건이 더 명확히 분리된 연구를 우선했다."
+  },
+  {
+    "title": "“Noticed but not used”: The gap between AI feedback and its delayed application in L2 academic writing",
+    "authors": [
+      "Akihiko Sasaki",
+      "Osamu Takeuchi"
+    ],
+    "year": 2026,
+    "journal": "Asian Journal of English Language Teaching",
+    "doi": "10.65961/ajelt-2026-4-005",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 3,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7172263487",
+    "public_url": "https://ajelt.ojhhk.com/EN/Y2026/V35/I4",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생의 지연된 피드백 적용을 질적으로 다뤘으며, 상위 12편에서는 실제 수정 결과의 비교 또는 수정 양상 분석이 더 명확한 연구를 우선했다."
+  },
+  {
+    "title": "Effectiveness of ChatGPT Feedback on Low-Level English Students’ Writing Proficiency and Their Perceptions: An Experimental Study",
+    "authors": [
+      "Quynh Hoa Vu",
+      "Kim Phuc Nguyen"
+    ],
+    "year": 2026,
+    "journal": "International Journal of AI in Language Education",
+    "doi": "10.54855/ijaile.26324",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 1,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7213418554",
+    "public_url": "https://ijaile.org/index.php/ijaile/article/view/47",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "초안에 ChatGPT 피드백을 받은 소규모 대학생 비교 연구이며, 상위 12편에서는 집단 간 또는 조건 간 비교 결과가 명확한 연구를 우선했다."
+  },
+  {
+    "title": "Argument-First Versus Language-First Generative AI Feedback in Chinese EFL Argumentative Writing: A Randomized Study",
+    "authors": [
+      "Jianying Lyu"
+    ],
+    "year": 2026,
+    "journal": "English Language Teaching",
+    "doi": "10.5539/elt.v19n11p65",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 0,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\" OR \"GPT-4\") AND feedback AND (writing OR essay) AND (undergraduates OR \"first-year composition\" OR \"first language\" OR \"college writing\"),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7223104653",
+    "public_url": "https://ccsenet.org/journal/index.php/elt/article/view/0/53878",
+    "review_status": "초록만 확인",
+    "selection_status": "포함",
+    "selection_reason": "대학생의 첫 초안에 근거한 생성형 AI 피드백 순서를 무작위로 비교하고 수정의 질과 독립 쓰기 전이를 측정했다."
+  },
+  {
+    "title": "Changes in College Students’ English Essay Outputs Following Generative AI Feedback : Focusing on Writing Achievement, Learner Perceptions, and Utilization Patterns",
+    "authors": [
+      "Surim Lee"
+    ],
+    "year": 2026,
+    "journal": "교양교육연구",
+    "doi": "10.46392/kjge.2026.20.5.255",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 0,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\") AND (feedback AND (essay OR \"academic writing\") AND (revision OR revise OR \"writing performance\")),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7225569144",
+    "public_url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003402207",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "대학생의 영어 초고와 수정본을 분석한 단일 집단 연구이며, 상위 12편 선정에서 비교 조건이 있는 외국어 글쓰기 연구를 우선했다."
+  },
+  {
+    "title": "Exploring the effects of AI-generated feedback on EFL writing fluency and quality: a process and product-based perspective",
+    "authors": [
+      "Oumaima Belgamra"
+    ],
+    "year": 2026,
+    "journal": "Technology in Language Teaching & Learning",
+    "doi": "10.29140/tltl.2026.103995",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 0,
+    "search_query": "title_and_abstract.search:(\"AI-generated feedback\" OR \"ChatGPT feedback\" OR \"AI-generated written feedback\") AND (writing OR essay),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7223092327",
+    "public_url": "https://www.castledown.com.au/journals/tltl/article/view/tltl.2026.103995",
+    "review_status": "초록만 확인",
+    "selection_status": "제외",
+    "selection_reason": "자기 수정과 ChatGPT 보조 수정을 무작위로 비교한 14명 탐색 연구이며, 상위 12편 선정에서 더 큰 비교 연구 및 별도의 대학 교양 글쓰기 맥락을 우선했다."
+  },
+  {
+    "title": "Self-Monitoring And Selective Revision With Generative AI Prompts In College Writing －Evaluation Of AI Suggestions And Revision Patterns Across Paragraph Types",
+    "authors": [
+      "Seonyoung Park"
+    ],
+    "year": 2026,
+    "journal": "리터러시 연구",
+    "doi": "10.37736/kjlr.2026.10.17.5.11",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 0,
+    "search_query": "title_and_abstract.search:(\"ChatGPT\" OR \"generative AI\" OR \"GPT-4\") AND feedback AND (writing OR essay) AND (undergraduates OR \"first-year composition\" OR \"first language\" OR \"college writing\"),publication_year:2023-2026,type:article",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7239400399",
+    "public_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003404155",
+    "review_status": "초록만 확인",
+    "publication_language": "한국어",
+    "selection_status": "포함",
+    "selection_reason": "대학 교양 글쓰기에서 자신의 초안에 AI 피드백을 받은 학생들의 수정 양상을 성찰일지로 분석했다."
+  },
+  {
+    "title": "Enhancing university level English proficiency with generative AI: Empirical insights into automated feedback and learning outcomes",
+    "authors": [
+      "Sumie Chan",
+      "Noble Po Kan Lo",
+      "Alan Wong"
+    ],
+    "year": 2024,
+    "journal": "Contemporary Educational Technology",
+    "doi": "10.30935/cedtech/15607",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 115,
+    "search_query": "ERIC 웹 검색: \"ChatGPT\" \"feedback\" \"writing\" \"revision\" college draft site:eric.ed.gov 및 철회 공지의 선행 연구 DOI 확인",
+    "search_date": "2026-12-26",
+    "openalex_id": "W4404332403",
+    "public_url": "https://eric.ed.gov/?id=EJ1449367",
+    "review_status": "초록만 확인",
+    "publication_language": "영어",
+    "selection_status": "포함",
+    "selection_reason": "대학생 918명의 에세이 작성 후 GPT-3.5-turbo 피드백 유무를 무작위로 비교했고, 수정 글 점수와 학습 경험을 측정했다.",
+    "eric_id": "EJ1449367"
+  },
+  {
+    "title": "대학생 글쓰기의 문법⋅표현⋅논리오류 변화 연구 -GPT-4 피드백 수용 양상을 중심으로-",
+    "authors": [
+      "이재성"
+    ],
+    "year": 2026,
+    "journal": "대학교양교육연구",
+    "doi": "10.23115/jlaeri.2026.11.02.187.",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 0,
+    "search_query": "KCI 웹 검색: 대학 글쓰기 생성형 AI 피드백 고쳐쓰기 한국어 대학생 챗GPT 수정 양상 site:kci.go.kr",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7247754870",
+    "public_url": "https://kci.go.kr/kciportal/landing/article.kci?arti_id=ART003376124",
+    "review_status": "초록만 확인",
+    "publication_language": "한국어",
+    "selection_status": "포함",
+    "selection_reason": "대학생 39명이 초고에 GPT-4 피드백을 받고 수정했으며, 연구가 수용 유형별 문법·표현·논리 오류 변화를 비교했다."
+  },
+  {
+    "title": "논증적 글쓰기 교육에서 AI 챗봇 피드백 활용과 학습자 수용 양상 연구 - GPTs 기반 맞춤형 피드백 챗봇 개발 및 교육 효과 분석을 중심으로",
+    "authors": [
+      "주민재"
+    ],
+    "year": 2025,
+    "journal": "리터러시 연구",
+    "doi": "10.37736/kjlr.2025.08.16.4.07",
+    "abstract": "공개 저장소에는 싣지 않음. public_url에서 확인",
+    "cited_by_count": 1,
+    "search_query": "KCI 인용 추적: \"논증적 글쓰기 교육에서 AI 챗봇 피드백 활용과 학습자 수용 양상 연구\" GPTs",
+    "search_date": "2026-12-26",
+    "openalex_id": "W7084397634",
+    "public_url": "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?artiId=ART003242127",
+    "review_status": "초록만 확인",
+    "publication_language": "한국어",
+    "selection_status": "포함",
+    "selection_reason": "대학 글쓰기의 보고서 초고에 ChatGPT-4o 피드백을 적용한 50명의 수정본을 전문가 3명이 평가했다."
+  }
+]
