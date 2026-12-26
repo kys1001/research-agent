@@ -12,7 +12,7 @@
 | KCI | `대학 글쓰기 생성형 AI 피드백 고쳐쓰기 한국어 대학생 챗GPT 수정 양상 site:kci.go.kr`, `대학생 생성형 AI 피드백 한국어 모국어 글쓰기 초고 수정 논문 챗GPT site:kci.go.kr`, 관련 논문의 인용과 정확한 제목 확인 | 신규 포함 2편, ART003376124 및 ART003242127 |
 | 출판사·대학 저장소 | 기존 및 신규 후보의 제목·DOI 일치 여부, 초록·공개 원문 접근, 철회 기록 확인 | 개별 후보의 링크와 예외를 아래에 기록 |
 
-OpenAlex에서 확인한 32건은 서로 다른 DOI였고, 기존 20편과 겹치는 4건을 새 후보 계산에서 제외했다. ERIC·KCI 사이트 한정 웹 검색과 인용 추적은 보완 검색으로, 전체 적중 건수는 집계하지 않았다. 기존 후보 20편과, 보완 검색에서 발견해 선정 기준을 확인한 신규 논문 3편을 `papers.json`에 유지했다. 이 목록 23편에서 12편을 포함으로, 11편을 이번 선정에서 제외로 기록했다. 제외에는 관련성이나 비교 설계에서 우선순위가 낮은 적격 후보도 있으며, 행별 이유는 `selection_reason`에서 확인할 수 있다. DOI는 URL 접두어와 대소문자를 정규화해 비교했고, ERIC 번호가 있는 행은 함께 대조했다.
+OpenAlex에서 확인한 32건은 서로 다른 DOI였고, 기존 20편과 겹치는 4건을 새 후보 계산에서 제외했다. ERIC·KCI 사이트 한정 웹 검색과 인용 추적은 보완 검색으로, 전체 적중 건수는 집계하지 않았다. 기존 후보 20편과, 보완 검색에서 발견해 선정 기준을 확인한 신규 논문 3편을 `papers.json`에 유지했다. 이 목록 23편에서 12편을 포함으로, 10편을 이번 선정에서 제외로, 1편(`10.1016/j.system.2025.103837`)을 확인 필요로 기록했다(2026. 12. 27. 편수 표기 정정). 제외에는 관련성이나 비교 설계에서 우선순위가 낮은 적격 후보도 있으며, 행별 이유는 `selection_reason`에서 확인할 수 있다. DOI는 URL 접두어와 대소문자를 정규화해 비교했고, ERIC 번호가 있는 행은 함께 대조했다.
 
 ## 신규 포함 및 주요 제외
 
@@ -21,7 +21,7 @@ OpenAlex에서 확인한 32건은 서로 다른 DOI였고, 기존 20편과 겹�
 - 주민재, 2025. 대학 글쓰기 참여자 50명의 ChatGPT-4o 챗봇 피드백과 보고서 수정. DOI `10.37736/kjlr.2025.08.16.4.07`. [KCI 초록](https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?artiId=ART003242127).
 - `10.1016/j.caeo.2025.100249`는 Chan 등(2024)의 연구와 상당 부분 중복되어 철회했다는 출판사 공지가 있다. 독립 연구 건수에서 제외했다. [출판사 철회 공지](https://www.sciencedirect.com/science/article/pii/S2666557325000084).
 - `10.1016/j.compcom.2025.102923`은 수정 활동을 실시했으나 주요 평가가 설문과 성찰 에세이로, 글의 질 변화나 수정 행동을 직접 측정하는 연구를 우선했다. [출판사 초록](https://www.sciencedirect.com/science/article/pii/S8755461525000106).
-- `10.1016/j.system.2025.103837`은 대학 저장소에서 DOI와 서지 정보를 확인했다. 공개 초록이나 원문을 열어 선정 기준을 확인하지 못해 제외했다. [TED University 서지](https://avesis.tedu.edu.tr/yayin/d4f08348-aebc-4f07-9055-c529227fbbea/exploring-second-language-writers-engagement-with-chatgpt-feedback-revision-behaviors-and-perceptions).
+- `10.1016/j.system.2025.103837`은 대학 저장소에서 DOI와 서지 정보를 확인했다. 공개 초록이나 원문을 열어 선정 기준을 확인하지 못해 포함하지 않고 확인 필요로 두었다. [TED University 서지](https://avesis.tedu.edu.tr/yayin/d4f08348-aebc-4f07-9055-c529227fbbea/exploring-second-language-writers-engagement-with-chatgpt-feedback-revision-behaviors-and-perceptions).
 
 ## 링크와 확인 수준
 
