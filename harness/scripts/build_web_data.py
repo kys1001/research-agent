@@ -71,7 +71,14 @@ paper_fields = (
 public_evidence = [
     {
         **{field: paper[field] for field in paper_fields if field in paper},
-        'results': [{field: result[field] for field in ('measure', 'finding')} for result in paper['results']],
+        'results': [
+            {
+                'measure': result['measure'],
+                'finding': result['finding'],
+                'abstract_quotes': result.get('abstract_quotes', []) if paper['decision'] == '포함' else [],
+            }
+            for result in paper['results']
+        ],
     }
     for paper in evidence
 ]

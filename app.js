@@ -60,7 +60,16 @@ function paperRow(paper) {
   if (paper.results?.length) {
     const findings = element('ul');
     for (const result of paper.results) {
-      findings.append(element('li', `${result.measure} · ${result.finding}`));
+      const finding = element('li', `${result.measure} · ${result.finding}`);
+      if (result.abstract_quotes?.length) {
+        const quotes = element('div', '', 'abstract-quotes');
+        quotes.append(element('p', '초록의 근거 문장', 'abstract-quotes-label'));
+        for (const quote of result.abstract_quotes) {
+          quotes.append(element('blockquote', `“${quote}”`));
+        }
+        finding.append(quotes);
+      }
+      findings.append(finding);
     }
     results.append(findings);
   } else {

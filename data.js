@@ -20,11 +20,17 @@ window.researchData = {
       "results": [
         {
           "measure": "학습 성과",
-          "finding": "연구 1에서 두 집단 간 학습 성과 차이가 관찰되지 않았다. 효과 크기 수치는 초록에 없음."
+          "finding": "연구 1에서 두 집단 간 학습 성과 차이가 관찰되지 않았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "no difference in learning outcomes between the two groups"
+          ]
         },
         {
           "measure": "피드백 선호",
-          "finding": "연구 2에서는 AI 생성 피드백과 사람 피드백 선호가 거의 반반으로 나뉘었다. 정확한 비율은 초록에 없음."
+          "finding": "연구 2에서는 AI 생성 피드백과 사람 피드백 선호가 거의 반반으로 나뉘었다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": [
+            "a near even split in preference for AI-generated or human-generated feedback"
+          ]
         }
       ]
     },
@@ -47,11 +53,17 @@ window.researchData = {
       "results": [
         {
           "measure": "학업 글쓰기 능력",
-          "finding": "ChatGPT 형성 피드백 개입에서 유의한 긍정적 결과가 보고됐다. 효과 크기 수치는 초록에 없음."
+          "finding": "ChatGPT 형성 피드백 개입에서 유의한 긍정적 결과가 보고됐다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "a significant positive impact of ChatGPT on students' academic writing skills"
+          ]
         },
         {
           "measure": "학습자 인식",
-          "finding": "학업 글쓰기 능력에 미친 영향에 대한 학생 인식은 대체로 긍정적이었다. 정확한 비율은 초록에 없음."
+          "finding": "학업 글쓰기 능력에 미친 영향에 대한 학생 인식은 대체로 긍정적이었다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": [
+            "students’ perceptions of the impact were also overwhelmingly positive"
+          ]
         }
       ]
     },
@@ -74,11 +86,17 @@ window.researchData = {
       "results": [
         {
           "measure": "글쓰기 수행",
-          "finding": "ChatGPT 피드백 이후 글의 간결성, 문법, 핵심 정보 포함, 수동태 사용에서 유의한 개선이 보고됐다. 효과 크기 수치는 초록에 없음."
+          "finding": "ChatGPT 피드백 이후 글의 간결성, 문법, 핵심 정보 포함, 수동태 사용에서 유의한 개선이 보고됐다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "significant improvements in various aspects of writing, including conciseness, grammar, inclusion of key information, and the use of passive voice, following ChatGPT feedback"
+          ]
         },
         {
           "measure": "학습자 인식",
-          "finding": "초점집단 면담에서 글쓰기 능력 향상에 대한 ChatGPT의 역할을 긍정적으로 인식했다. 정확한 비율은 초록에 없음."
+          "finding": "초점집단 면담에서 글쓰기 능력 향상에 대한 ChatGPT의 역할을 긍정적으로 인식했다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": [
+            "students expressing positive perceptions of ChatGPT's role in enhancing their writing skills"
+          ]
         }
       ]
     },
@@ -101,15 +119,18 @@ window.researchData = {
       "results": [
         {
           "measure": "피드백 반박·무시 비율",
-          "finding": "피드백의 약 38%를 명시적으로 반박(22%)하거나 무시(16%)했다."
+          "finding": "피드백의 약 38%를 명시적으로 반박(22%)하거나 무시(16%)했다.",
+          "abstract_quotes": []
         },
         {
           "measure": "피드백 거부",
-          "finding": "글쓰기 숙련도를 통제했을 때 내용 수준 피드백의 거부 비율이 형식 수준보다 유의하게 높았다. 효과 크기 수치는 초록에 없음."
+          "finding": "글쓰기 숙련도를 통제했을 때 내용 수준 피드백의 거부 비율이 형식 수준보다 유의하게 높았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "피드백 수용 장벽",
-          "finding": "성찰 자료에서 과도한 양, 구체적 오류 표시 부족, 반복성, 필자의 의도 오해, 명료성·예시 부족, 관련성 낮은 피드백이 보고됐다."
+          "finding": "성찰 자료에서 과도한 양, 구체적 오류 표시 부족, 반복성, 필자의 의도 오해, 명료성·예시 부족, 관련성 낮은 피드백이 보고됐다.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -132,15 +153,24 @@ window.researchData = {
       "results": [
         {
           "measure": "사후 글쓰기 점수",
-          "finding": "공분산 분석에서 ChatGPT군의 사후 글쓰기 점수가 AWE군과 통제군보다 유의하게 높았다. 효과 크기 수치는 초록에 없음."
+          "finding": "공분산 분석에서 ChatGPT군의 사후 글쓰기 점수가 AWE군과 통제군보다 유의하게 높았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "the ChatGPT group scored significantly higher than the AWE group and the control group in post-writing performance as measured by their writing score"
+          ]
         },
         {
           "measure": "이상적 제2언어 글쓰기 자아",
-          "finding": "ChatGPT군은 AWE군보다 유의하게 낮았고 효과 크기는 중간이었다. 효과 크기 수치는 초록에 없음."
+          "finding": "ChatGPT군은 AWE군보다 유의하게 낮았고 효과 크기는 중간이었다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "in terms of students’ ideal L2 writing self, the ChatGPT group performed significantly lower than the AWE group with a medium effect size"
+          ]
         },
         {
           "measure": "도구 의존 및 글쓰기 주도성",
-          "finding": "성찰문 분석에서 도구 의존 또는 과의존과 이에 동반된 창의성·주도성 저하가 나타났다."
+          "finding": "성찰문 분석에서 도구 의존 또는 과의존과 이에 동반된 창의성·주도성 저하가 나타났다.",
+          "abstract_quotes": [
+            "Qualitative analysis of students’ reflection papers revealed students’ (over)reliance on the tool and the accompanying loss of creativity and agency"
+          ]
         }
       ]
     },
@@ -163,15 +193,26 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 빈도",
-          "finding": "AI 피드백 후 수정 빈도가 교사 피드백만 적용한 경우보다 일관되게 높았다. 두 유형을 결합했을 때 수정 빈도가 가장 높았다. 정확한 빈도 및 효과 크기 수치는 초록에 없음."
+          "finding": "AI 피드백 후 수정 빈도가 교사 피드백만 적용한 경우보다 일관되게 높았다. 두 유형을 결합했을 때 수정 빈도가 가장 높았다. 정확한 빈도 및 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "AI-generated feedback consistently resulted in higher revision frequencies compared to teacher-generated feedback alone",
+            "The integration of teacher- and AI-generated feedback yielded the highest revision frequencies"
+          ]
         },
         {
           "measure": "피드백 순서별 수정량",
-          "finding": "AI→교사 순서에서 수정량이 소폭 많았으나 두 순서 간 차이는 통계적으로 유의하지 않았다. 효과 크기 수치는 초록에 없음."
+          "finding": "AI→교사 순서에서 수정량이 소폭 많았으나 두 순서 간 차이는 통계적으로 유의하지 않았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "no statistically significant differences were found between the two orders",
+            "the AIGF-TGF order showed a slightly greater quantity of revisions made by students"
+          ]
         },
         {
           "measure": "피드백 초점",
-          "finding": "결합 과정에서 AI 피드백은 표층 문제를, 교사 피드백은 상위 수준의 문제를 다뤘다."
+          "finding": "결합 과정에서 AI 피드백은 표층 문제를, 교사 피드백은 상위 수준의 문제를 다뤘다.",
+          "abstract_quotes": [
+            "AI-generated feedback that addressed surface-level issues, while teacher-generated feedback focused on higher-order concerns"
+          ]
         }
       ]
     },
@@ -194,15 +235,24 @@ window.researchData = {
       "results": [
         {
           "measure": "피드백 참여 및 수정 정확도",
-          "finding": "교사 피드백에서 참여 수준과 수정 정확도가 더 높았다. 효과 크기 수치는 초록에 없음."
+          "finding": "교사 피드백에서 참여 수준과 수정 정확도가 더 높았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "students displayed higher levels of engagement and achieved greater accuracy in their revisions when using teacher feedback"
+          ]
         },
         {
           "measure": "범주별 수정 반영",
-          "finding": "언어와 내용 문제는 교사 피드백으로 효과적으로 처리했고, ChatGPT의 구성 관련 피드백을 성공적으로 반영하는 경향이 있었다. 효과 크기 수치는 초록에 없음."
+          "finding": "언어와 내용 문제는 교사 피드백으로 효과적으로 처리했고, ChatGPT의 구성 관련 피드백을 성공적으로 반영하는 경향이 있었다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "students effectively addressed language and content issues with teacher feedback but showed a particular inclination towards successfully integrating feedback on organization from ChatGPT"
+          ]
         },
         {
           "measure": "학습자 선호",
-          "finding": "설문에서는 대체로 교사 피드백을 선호했으며 구성 관련 ChatGPT 피드백의 강점도 인식했다. 정확한 비율은 초록에 없음."
+          "finding": "설문에서는 대체로 교사 피드백을 선호했으며 구성 관련 ChatGPT 피드백의 강점도 인식했다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": [
+            "a general preference for teacher feedback while recognizing the unique strengths of ChatGPT feedback, particularly in relation to organization"
+          ]
         }
       ]
     },
@@ -225,7 +275,8 @@ window.researchData = {
       "results": [
         {
           "measure": "초록에 없음",
-          "finding": "초록에 없음"
+          "finding": "초록에 없음",
+          "abstract_quotes": []
         }
       ]
     },
@@ -248,15 +299,18 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 글 점수",
-          "finding": "사람 피드백에 따라 수정한 글에서 총체적·분석적 점수 상승폭이 더 컸다. 효과 크기 수치는 초록에 없음."
+          "finding": "사람 피드백에 따라 수정한 글에서 총체적·분석적 점수 상승폭이 더 컸다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "피드백 초점",
-          "finding": "사람 피드백은 지시형과 구성·내용에, ChatGPT 피드백은 정보 제공형과 전달의 이해 가능성·어휘 선택에 더 초점을 두었다."
+          "finding": "사람 피드백은 지시형과 구성·내용에, ChatGPT 피드백은 정보 제공형과 전달의 이해 가능성·어휘 선택에 더 초점을 두었다.",
+          "abstract_quotes": []
         },
         {
           "measure": "학습자 선호",
-          "finding": "어휘 선택과 언어 사용을 가장 어렵게 여겼으며 두 유형 사이에 뚜렷한 선호가 없었다. 정확한 비율은 초록에 없음."
+          "finding": "어휘 선택과 언어 사용을 가장 어렵게 여겼으며 두 유형 사이에 뚜렷한 선호가 없었다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -279,11 +333,13 @@ window.researchData = {
       "results": [
         {
           "measure": "참여",
-          "finding": "ChatGPT군에서 정서적 참여(추정치 0.45)와 행동적 참여(추정치 0.29)가 유의하게 개선됐다."
+          "finding": "ChatGPT군에서 정서적 참여(추정치 0.45)와 행동적 참여(추정치 0.29)가 유의하게 개선됐다.",
+          "abstract_quotes": []
         },
         {
           "measure": "쓰기 수행",
-          "finding": "ChatGPT군에서 쓰기 수행 개선이 보고됐다(집단×시점 상호작용 추정치 4.19)."
+          "finding": "ChatGPT군에서 쓰기 수행 개선이 보고됐다(집단×시점 상호작용 추정치 4.19).",
+          "abstract_quotes": []
         }
       ]
     },
@@ -306,15 +362,25 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 에세이 점수",
-          "finding": "ChatGPT 피드백을 활용한 수정 에세이의 점수가 유의하게 더 높았다. 효과 크기 수치는 초록에 없음."
+          "finding": "ChatGPT 피드백을 활용한 수정 에세이의 점수가 유의하게 더 높았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "students obtained significantly higher scores on the revised essays using ChatGPT feedback"
+          ]
         },
         {
           "measure": "인지된 유용성 및 사용 용이성",
-          "finding": "수정 후 설문에서 두 요인을 조사했다. 결과 문장에서 더 높게 평가된 피드백 유형이 생략되어 비교 방향과 수치는 초록에 없음."
+          "finding": "수정 후 설문에서 두 요인을 조사했다. 결과 문장에서 더 높게 평가된 피드백 유형이 생략되어 비교 방향과 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "a 5-point Likert-scale questionnaire regarding PU and PEOU of the two types of feedback",
+            "students perceived more useful and easier to use than ChatGPT feedback in the revision process"
+          ]
         },
         {
           "measure": "면담에서 보고된 경향",
-          "finding": "교사 피드백은 정서적 지원과 명료성, ChatGPT 피드백은 포괄성이 강점으로 언급됐다. ChatGPT 피드백은 언어적으로 복잡하거나 일반적이라는 평가도 나왔다."
+          "finding": "교사 피드백은 정서적 지원과 명료성, ChatGPT 피드백은 포괄성이 강점으로 언급됐다. ChatGPT 피드백은 언어적으로 복잡하거나 일반적이라는 평가도 나왔다.",
+          "abstract_quotes": [
+            "students valued teacher feedback for its emotional support and clarity, they found ChatGPT feedback more comprehensive yet often linguistically complex and generic"
+          ]
         }
       ]
     },
@@ -337,11 +403,13 @@ window.researchData = {
       "results": [
         {
           "measure": "글쓰기 수행",
-          "finding": "ChatGPT군에서 문법·어휘는 유의하게 개선됐고 내용·구성의 변화는 제한적이었다. 교사군은 어떤 영역에서도 유의한 개선이 보고되지 않았다. 효과 크기 수치는 초록에 없음."
+          "finding": "ChatGPT군에서 문법·어휘는 유의하게 개선됐고 내용·구성의 변화는 제한적이었다. 교사군은 어떤 영역에서도 유의한 개선이 보고되지 않았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "피드백 참여와 글쓰기 향상의 관계",
-          "finding": "세 참여 차원 모두 글쓰기 향상과 양의 관련이 있었고, 행동적 참여는 ChatGPT 피드백 효과의 가장 강하고 직접적인 예측변수로 보고됐다. 추정치 수치는 초록에 없음."
+          "finding": "세 참여 차원 모두 글쓰기 향상과 양의 관련이 있었고, 행동적 참여는 ChatGPT 피드백 효과의 가장 강하고 직접적인 예측변수로 보고됐다. 추정치 수치는 초록에 없음.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -364,7 +432,8 @@ window.researchData = {
       "results": [
         {
           "measure": "굴절 형태소 오류",
-          "finding": "실험군에서 통제군보다 모든 굴절 형태소 유형의 오류가 적었다. 정확한 변화량과 효과 크기 수치는 초록에 없음."
+          "finding": "실험군에서 통제군보다 모든 굴절 형태소 유형의 오류가 적었다. 정확한 변화량과 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -387,11 +456,13 @@ window.researchData = {
       "results": [
         {
           "measure": "단계별 에세이 점수",
-          "finding": "3단계 AI 피드백 후 점수가 2단계 교사 피드백 후 점수와 비슷했으며, 문법 문제 식별과 명료성 개선이 두드러졌다. 점수와 효과 크기 수치는 초록에 없음."
+          "finding": "3단계 AI 피드백 후 점수가 2단계 교사 피드백 후 점수와 비슷했으며, 문법 문제 식별과 명료성 개선이 두드러졌다. 점수와 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "피드백 특성",
-          "finding": "사람 피드백은 내용 전개와 문장 복잡성에 더 풍부하고 맥락에 맞는 안내를 제공했고, ChatGPT는 더 균일하고 주로 표층 교정에 집중했다."
+          "finding": "사람 피드백은 내용 전개와 문장 복잡성에 더 풍부하고 맥락에 맞는 안내를 제공했고, ChatGPT는 더 균일하고 주로 표층 교정에 집중했다.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -414,11 +485,13 @@ window.researchData = {
       "results": [
         {
           "measure": "표현 인지와 독립 사용",
-          "finding": "학습자가 다양한 학술 어휘와 복합 구문을 인지했으나, 이를 독립적으로 사용하는 경우는 드물었다."
+          "finding": "학습자가 다양한 학술 어휘와 복합 구문을 인지했으나, 이를 독립적으로 사용하는 경우는 드물었다.",
+          "abstract_quotes": []
         },
         {
           "measure": "적용 장벽",
-          "finding": "인지 부하, 오류에 대한 두려움, 과제 완료 압박이 새 언어 형식의 회상과 시도에 방해가 될 수 있다고 보고했다."
+          "finding": "인지 부하, 오류에 대한 두려움, 과제 완료 압박이 새 언어 형식의 회상과 시도에 방해가 될 수 있다고 보고했다.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -441,11 +514,13 @@ window.researchData = {
       "results": [
         {
           "measure": "사전·사후 쓰기 점수",
-          "finding": "실험군 내 평균 점수가 유의하게 개선됐다(초록 표기 p=.00<.05). 초록은 통제군과 대비해 설명하며 집단 간 변화량 비교 수치는 초록에 없음."
+          "finding": "실험군 내 평균 점수가 유의하게 개선됐다(초록 표기 p=.00<.05). 초록은 통제군과 대비해 설명하며 집단 간 변화량 비교 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "학습자 인식",
-          "finding": "즉각적·대화형·개인화 응답을 긍정적으로 평가하면서 프롬프트 작성의 어려움과 무비판적 수용을 걱정했다."
+          "finding": "즉각적·대화형·개인화 응답을 긍정적으로 평가하면서 프롬프트 작성의 어려움과 무비판적 수용을 걱정했다.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -468,31 +543,52 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 글 종합 품질",
-          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 0.811점(95% CI [0.424, 1.198])으로 논증 우선이 앞섰다."
+          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 0.811점(95% CI [0.424, 1.198])으로 논증 우선이 앞섰다.",
+          "abstract_quotes": [
+            "Adjusted AF–LF differences in D0–D2 change favored AF for overall quality (0.811 points, 95% CI [0.424, 1.198])"
+          ]
         },
         {
           "measure": "수정 글 논증 품질",
-          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 1.102점(95% CI [0.668, 1.536])으로 논증 우선이 앞섰다."
+          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 1.102점(95% CI [0.668, 1.536])으로 논증 우선이 앞섰다.",
+          "abstract_quotes": [
+            "Adjusted AF–LF differences in D0–D2 change favored AF for overall quality (0.811 points, 95% CI [0.424, 1.198]) and argumentation (1.102 points, 95% CI [0.668, 1.536])"
+          ]
         },
         {
           "measure": "수정 글 언어 품질",
-          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 0.020점(95% CI [−0.381, 0.420])으로 뚜렷한 차이를 확인하지 못했다."
+          "finding": "초고에서 2차 수정본까지의 변화에서 보정 차이(AF−LF)는 0.020점(95% CI [−0.381, 0.420])으로 뚜렷한 차이를 확인하지 못했다.",
+          "abstract_quotes": [
+            "but not language quality (0.020 points, 95% CI [−0.381, 0.420])"
+          ]
         },
         {
           "measure": "수정 깊이 및 피드백 반영",
-          "finding": "수정 깊이와 반영에서 단계별 교차 양상이 나타났다. 세부 추정치 수치는 초록에 없음."
+          "finding": "수정 깊이와 반영에서 단계별 교차 양상이 나타났다. 세부 추정치 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "Revision depth and implementation showed stage-specific crossovers"
+          ]
         },
         {
           "measure": "언어 관련 대비",
-          "finding": "언어 관련 대비는 주 분석의 Holm 보정 뒤 유의하지 않았고, 완전쌍 민감도 분석에서 교차 양상이 관찰됐다. 세부 대비 조건과 추정치 수치는 초록에 없음."
+          "finding": "언어 관련 대비는 주 분석의 Holm 보정 뒤 유의하지 않았고, 완전쌍 민감도 분석에서 교차 양상이 관찰됐다. 세부 대비 조건과 추정치 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "Language contrasts did not survive primary Holm adjustment, although complete-pair sensitivity analysis detected a crossover"
+          ]
         },
         {
           "measure": "AI 미사용 전이 과제의 논증",
-          "finding": "논증 우선이 앞섰다(1.057점, 95% CI [0.508, 1.606])."
+          "finding": "논증 우선이 앞섰다(1.057점, 95% CI [0.508, 1.606]).",
+          "abstract_quotes": [
+            "Argumentation transfer favored AF (1.057 points, 95% CI [0.508, 1.606])"
+          ]
         },
         {
           "measure": "AI 미사용 전이 과제의 종합 결과",
-          "finding": "종합 전이 결과는 덜 일관됐고 완전쌍 분석의 신뢰구간에는 0이 포함됐다(0.685점, 95% CI [−0.111, 1.481])."
+          "finding": "종합 전이 결과는 덜 일관됐고 완전쌍 분석의 신뢰구간에는 0이 포함됐다(0.685점, 95% CI [−0.111, 1.481]).",
+          "abstract_quotes": [
+            "overall transfer was less consistent, with the complete-pair interval including zero (0.685 points, 95% CI [−0.111, 1.481])"
+          ]
         }
       ]
     },
@@ -515,19 +611,23 @@ window.researchData = {
       "results": [
         {
           "measure": "영어 에세이 쓰기 점수",
-          "finding": "AI 피드백 뒤 구성·내용·어휘·문법·표기 영역 점수가 모두 유의하게 올랐으며 문법·어휘의 효과 크기가 컸다. 효과 크기 수치는 초록에 없음."
+          "finding": "AI 피드백 뒤 구성·내용·어휘·문법·표기 영역 점수가 모두 유의하게 올랐으며 문법·어휘의 효과 크기가 컸다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "초고 완성도별 쓰기 점수 변화",
-          "finding": "완성도가 낮은 초고에서는 모든 영역이 유의하게 개선됐고, 높은 초고에서는 주로 어휘·문법·표기에서 유의한 변화가 나타났다. 효과 크기 수치는 초록에 없음."
+          "finding": "완성도가 낮은 초고에서는 모든 영역이 유의하게 개선됐고, 높은 초고에서는 주로 어휘·문법·표기에서 유의한 변화가 나타났다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "자동 텍스트 분석",
-          "finding": "Grammarly 분석에서 어휘 정교성과 텍스트 확장에 유의한 변화가 있었고 오류가 줄었다. 효과 크기 수치는 초록에 없음."
+          "finding": "Grammarly 분석에서 어휘 정교성과 텍스트 확장에 유의한 변화가 있었고 오류가 줄었다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "학습자 인식 및 선택적 반영",
-          "finding": "학생은 AI 피드백의 질·효율·유용성을 긍정적으로 보고하고 체감 부담이 줄었다고 했다. 질적 응답에서는 의도에 맞게 제안을 선택적으로 반영했다고 보고했다."
+          "finding": "학생은 AI 피드백의 질·효율·유용성을 긍정적으로 보고하고 체감 부담이 줄었다고 했다. 질적 응답에서는 의도에 맞게 제안을 선택적으로 반영했다고 보고했다.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -550,11 +650,13 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 글의 질",
-          "finding": "두 집단 모두 개선됐으며 ChatGPT군의 수정 후 점수가 자기 수정군보다 유의하게 높았다. 효과 크기 수치는 초록에 없음."
+          "finding": "두 집단 모두 개선됐으며 ChatGPT군의 수정 후 점수가 자기 수정군보다 유의하게 높았다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         },
         {
           "measure": "멈춤 및 수정 행동",
-          "finding": "AI 보조 수정은 멈춤과 수정 관련 일부 지표의 감소와 연관됐다. 감소한 개별 지표와 효과 크기 수치는 초록에 없음."
+          "finding": "AI 보조 수정은 멈춤과 수정 관련 일부 지표의 감소와 연관됐다. 감소한 개별 지표와 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": []
         }
       ]
     },
@@ -577,15 +679,26 @@ window.researchData = {
       "results": [
         {
           "measure": "자기보고 수용률",
-          "finding": "AI 제안의 자기보고 평균 수용률은 52.0%~56.6%였다."
+          "finding": "AI 제안의 자기보고 평균 수용률은 52.0%~56.6%였다.",
+          "abstract_quotes": [
+            "Mean self-reported adoption rates ranged from 52.0% to 56.6%"
+          ]
         },
         {
           "measure": "문단 유형별 수정 양상",
-          "finding": "네 유형 모두에서 기준을 설정·적용하는 수정이 나타났다. 분류·구분에서는 분류 체계의 수정이, 인과에서는 인과 관계 수정이 두드러졌다."
+          "finding": "네 유형 모두에서 기준을 설정·적용하는 수정이 나타났다. 분류·구분에서는 분류 체계의 수정이, 인과에서는 인과 관계 수정이 두드러졌다.",
+          "abstract_quotes": [
+            "Revisions involv ing criterion setting and application appeared across all four types",
+            "Classification restructuring and revisions to causal relationships were particularly prominent in classification and division and cause and effect, respectively"
+          ]
         },
         {
           "measure": "학습자 인식",
-          "finding": "사후 설문에서 문단 유형별 점검, AI 응답의 맥락화, 수정 방향을 스스로 정하는 데 긍정적이었다. 논리와 문장 수정에 도움을 받았으나 과도한 제안과 의도 오해도 보고됐다."
+          "finding": "사후 설문에서 문단 유형별 점검, AI 응답의 맥락화, 수정 방향을 스스로 정하는 데 긍정적이었다. 논리와 문장 수정에 도움을 받았으나 과도한 제안과 의도 오해도 보고됐다.",
+          "abstract_quotes": [
+            "Post-survey responses showed positive perceptions of paragraph-specific review, contextualizing AI responses, and independently determining revision directions",
+            "Students reported assistance with logic and sentence revision but identified problems such as exces sive revision suggestions and misinterpretations of their intent"
+          ]
         }
       ]
     },
@@ -608,15 +721,24 @@ window.researchData = {
       "results": [
         {
           "measure": "수정 에세이의 질",
-          "finding": "AI 피드백을 활용한 수정에서 에세이의 질이 유의하게 개선됐다. 효과 크기 수치는 초록에 없음."
+          "finding": "AI 피드백을 활용한 수정에서 에세이의 질이 유의하게 개선됐다. 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "significant improvements in the caliber of students’ essays"
+          ]
         },
         {
           "measure": "참여와 동기",
-          "finding": "질적 결과에서 참여와 동기의 증가가 보고됐다. 증가량 수치는 초록에 없음."
+          "finding": "질적 결과에서 참여와 동기의 증가가 보고됐다. 증가량 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "increases in engagement and motivation"
+          ]
         },
         {
           "measure": "수정 과정의 감정",
-          "finding": "AI 피드백 수신자는 수정 과정에서 복합적인 감정을 경험했다. 감정별 결과는 초록에 없음."
+          "finding": "AI 피드백 수신자는 수정 과정에서 복합적인 감정을 경험했다. 감정별 결과는 초록에 없음.",
+          "abstract_quotes": [
+            "a mixed emotional experience during revision among those who received AI feedback"
+          ]
         }
       ]
     },
@@ -639,15 +761,25 @@ window.researchData = {
       "results": [
         {
           "measure": "피드백 수용 방식별 비율",
-          "finding": "전체 피드백 중 선택적 수용이 48.5%, 전면 수용이 32.3%, 거부가 19.2%였다."
+          "finding": "전체 피드백 중 선택적 수용이 48.5%, 전면 수용이 32.3%, 거부가 19.2%였다.",
+          "abstract_quotes": [
+            "48.5%가 선택적 수용으로",
+            "전면 수용은 32.3%, 거부는 19.2%였다"
+          ]
         },
         {
           "measure": "문법 오류 변화",
-          "finding": "전면 수용과 선택적 수용에서 모두 문법 오류의 개선이 크게 나타났다. 변화량 수치는 초록에 없음."
+          "finding": "전면 수용과 선택적 수용에서 모두 문법 오류의 개선이 크게 나타났다. 변화량 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "문법 오류는 전면 수용과 선택적 수용 모두에서 높은 개선 효과"
+          ]
         },
         {
           "measure": "표현·논리 오류 변화",
-          "finding": "표현·논리 오류에서는 선택적 수용의 개선 결과가 가장 좋았다. 변화량 수치는 초록에 없음."
+          "finding": "표현·논리 오류에서는 선택적 수용의 개선 결과가 가장 좋았다. 변화량 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "표현과 논리 오류에서는 선택적 수용이 가장 우수한"
+          ]
         }
       ]
     },
@@ -670,11 +802,18 @@ window.researchData = {
       "results": [
         {
           "measure": "전문가 평가 보고서의 질",
-          "finding": "전문가가 보고서 품질 변화를 분석했다. 점수 변화 방향과 효과 크기 수치는 초록에 없음."
+          "finding": "전문가가 보고서 품질 변화를 분석했다. 점수 변화 방향과 효과 크기 수치는 초록에 없음.",
+          "abstract_quotes": [
+            "analyzed the changes in the quality of the report"
+          ]
         },
         {
           "measure": "피드백에 대한 학습자 인식",
-          "finding": "학습자는 챗봇 피드백을 대면 피드백보다 체계적이고 객관적이며 수정 방향 제시에도 더 효과적이라고 인식했다. 정확한 비율은 초록에 없음."
+          "finding": "학습자는 챗봇 피드백을 대면 피드백보다 체계적이고 객관적이며 수정 방향 제시에도 더 효과적이라고 인식했다. 정확한 비율은 초록에 없음.",
+          "abstract_quotes": [
+            "more systematic and objective than traditional face-to-face feedback",
+            "more effective in providing direction for revision"
+          ]
         }
       ]
     }
